@@ -29,7 +29,7 @@ It allows users to:
 
 ```bash
 # Clone repository
-git clone <your-repo-link>
+git clone https://github.com/ratnamanasa-02/Pet_Gallery.git
 cd pet_gallery_backend
 
 # Create virtual environment
